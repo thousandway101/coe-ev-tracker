@@ -10,9 +10,20 @@ Electric cars rose from 11.7% of new car registrations in 2022 to 45.0% in 2025.
 ## Dashboards
 Interactive Tableau version: https://public.tableau.com/app/profile/tim.rock1852/viz/SGElectricalcaradoption/Dashboard1?publish=yes
 
-![EV growth](images/ev_growth.png)
-![COE and supply](images/coe_supply.png)
-![Brands](images/brands.png)
+### Electric cars rose from 12% to over 60% of new cars
+*Electric share of new car registrations. Source: LTA*
+
+![Charts of electric car share by month and by year](images/ev_growth.png)
+
+### Registrations rose as the COE quota rose
+*Monthly COE premiums, car quota and new car registrations. Source: LTA*
+
+![Line charts of COE premiums, quota and registrations](images/coe_supply.png)
+
+### BYD overtook Toyota to lead Singapore's new car market
+*Share of new car registrations, 3-month rolling. Source: LTA*
+
+![Line chart of new car market share by brand, with BYD passing Toyota](images/brands.png)
 
 ## Tools
 Python (pandas), SQL (SQLite), Power BI, Tableau
